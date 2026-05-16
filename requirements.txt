@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+SpeechRecognition
+pydub
+groq
+python-dotenv
+pandas
+plotly

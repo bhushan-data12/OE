@@ -1,0 +1,12 @@
+# Environment files - never commit these!
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp audio files
+temp_*.wav
+temp_*.mp3
